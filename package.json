@@ -19,10 +19,10 @@
     "build-cli": "bun build src/cli.ts --target=node --format=esm --minify --outfile=dist/karabinex && chmod +x dist/karabinex",
     "build-web": "bun run scripts/build-web.ts",
     "typecheck": "bun check",
-    "lint": "bun lint --no-script src test",
-    "fix-lint": "bun lint --no-script --fix src test && bun run format",
-    "format": "bun fmt src test",
-    "check-format": "bun fmt --check src test"
+    "lint": "bun lint --no-script src test scripts",
+    "fix-lint": "bun lint --no-script --fix src test scripts && bun run format",
+    "format": "bun fmt src test scripts",
+    "check-format": "bun fmt --check src test scripts"
   },
   "type": "module",
   "engines": {

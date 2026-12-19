@@ -165,7 +165,7 @@ function refreshCopyState() {
 
 function formatInput() {
   try {
-    const parsed = JSON.parse(getInputValue());
+    const parsed: unknown = JSON.parse(getInputValue());
     const formatted = `${JSON.stringify(parsed, null, 2)}\n`;
     inputView.dispatch({
       changes: { from: 0, to: inputView.state.doc.length, insert: formatted },

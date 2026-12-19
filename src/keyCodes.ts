@@ -22,7 +22,7 @@ export function parseKeyCodes(data: unknown): KeyCodes {
       continue;
     }
 
-    const item = items[0];
+    const item: unknown = items[0];
     if (!isRecord(item)) {
       continue;
     }

@@ -49,7 +49,7 @@ function normalizeManipulator(manipulator: JsonMap): JsonMap {
   const modifiers = from?.modifiers as JsonMap | undefined;
   const mandatory = modifiers?.mandatory;
   if (Array.isArray(mandatory)) {
-    const sorted = [...mandatory].map((value) => String(value)).sort();
+    const sorted = mandatory.map(String).sort();
     if (modifiers) {
       modifiers.mandatory = sorted;
     }

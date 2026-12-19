@@ -1,5 +1,6 @@
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+
 import htmlnano from "htmlnano";
 import { transform } from "lightningcss";
 import posthtml from "posthtml";
@@ -22,7 +23,6 @@ const jsResult = await Bun.build({
   minify: true,
   sourcemap: "none",
   splitting: false,
-  write: false,
 });
 
 if (!jsResult.success) {
@@ -57,7 +57,7 @@ try {
       minifyJs: false,
       minifySvg: {},
     }),
-  ]).process(htmlSource, { from: sourceHtmlPath });
+  ]).process(htmlSource);
 
   writeFileSync(outputHtmlPath, processed.html);
 } finally {
