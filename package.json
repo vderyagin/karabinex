@@ -2,7 +2,6 @@
   "name": "karabinex",
   "version": "1.2.1",
   "devDependencies": {
-    "@biomejs/biome": "^2.5.0",
     "@codemirror/lang-json": "^6.0.2",
     "@codemirror/state": "^6.6.0",
     "@codemirror/view": "6.41.0",
@@ -12,19 +11,21 @@
     "lightningcss": "^1.32.0",
     "posthtml": "^0.16.7",
     "posthtml-inline": "^1.0.0",
-    "svgo": "^4.0.1",
-    "typescript": "^6.0.3"
+    "svgo": "^4.0.1"
   },
   "private": true,
   "scripts": {
     "test": "bun test",
     "build-cli": "bun build src/cli.ts --target=node --format=esm --minify --outfile=dist/karabinex && chmod +x dist/karabinex",
     "build-web": "bun run scripts/build-web.ts",
-    "typecheck": "tsc --noEmit",
-    "lint": "biome check ./src ./test",
-    "fix-lint": "biome check --write ./src ./test",
-    "format": "biome format --write ./src ./test",
-    "check-format": "biome format ./src ./test"
+    "typecheck": "bun check",
+    "lint": "bun lint --no-script src test",
+    "fix-lint": "bun lint --no-script --fix src test && bun run format",
+    "format": "bun fmt src test",
+    "check-format": "bun fmt --check src test"
   },
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "bun": ">=1.5.0"
+  }
 }

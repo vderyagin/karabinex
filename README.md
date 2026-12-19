@@ -58,7 +58,7 @@ karabinex --lint-config ./path/to/karabinex.json
 
 ## Development
 
-For local development, install [Bun](https://bun.sh/docs/installation), clone the repository, and run:
+For local development, install [Bun](https://bun.sh/docs/installation) 1.5.0 or later, clone the repository, and run:
 
 ```sh
 bun install

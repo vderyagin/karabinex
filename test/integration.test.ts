@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+
 import { parseJsonConfig, toManipulators } from "../src/index";
 import { makeKeyCodes } from "./testUtils";
 

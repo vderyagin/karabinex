@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+
 import { preprocess } from "../src/config";
 import { parseJsonConfig } from "../src/jsonConfig";
 

@@ -16,6 +16,7 @@ import {
   highlightSpecialChars,
   keymap,
 } from "@codemirror/view";
+
 import { buildConfigJson } from "./buildConfig";
 
 const initialInput = `{

@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+
 import { Chord } from "../src/chord";
 import { Command } from "../src/command";
 import { Key } from "../src/key";
@@ -8,8 +9,8 @@ import {
   captureTopLevelKeymaps,
   commandString,
   generate,
-  toManipulators as generatedToManipulators,
   toManipulator,
+  toManipulators as generatedToManipulators,
 } from "../src/manipulator";
 import { makeKeyCodes } from "./testUtils";
 

@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+
 import { parseKeyCodes } from "../src/keyCodes";
 import { buildConfig, buildConfigJson } from "../src/web/buildConfig";
 

@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+
 import { Command } from "../src/command";
 import { preprocess } from "../src/config";
 import { parseDefinitions } from "../src/definitions";

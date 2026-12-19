@@ -108,7 +108,9 @@ function validateKey(key: string, keyCodes: KeyCodes): void {
     Key.parse(key, keyCodes);
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
-    throw new Error(`Invalid key ${JSON.stringify(key)}: ${message}`);
+    throw new Error(`Invalid key ${JSON.stringify(key)}: ${message}`, {
+      cause: error,
+    });
   }
 }
 

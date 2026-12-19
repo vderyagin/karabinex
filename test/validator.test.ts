@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+
 import { KeymapDef } from "../src/jsonConfig";
 import { validate } from "../src/validator";
 import { makeKeyCodes } from "./testUtils";

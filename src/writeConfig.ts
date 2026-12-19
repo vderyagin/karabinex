@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from "node:fs";
+
 import { embeddedKeyCodes } from "./embeddedKeyCodes";
 import { parseJsonConfig } from "./jsonConfig";
 import { toManipulators } from "./transform";

@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+
 import { parseJsonConfig } from "../src/jsonConfig";
 import { toManipulators } from "../src/transform";
 import { makeKeyCodes } from "./testUtils";

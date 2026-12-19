@@ -1,5 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import { join, resolve } from "node:path";
+
 import { resolvePathArg } from "../src/pathArg";
 
 describe("resolvePathArg", () => {

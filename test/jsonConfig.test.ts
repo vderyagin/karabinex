@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+
 import { parseJsonConfig, parseJsonValue } from "../src/jsonConfig";
 
 describe("jsonConfig", () => {
